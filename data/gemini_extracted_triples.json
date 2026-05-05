@@ -1,0 +1,681 @@
+[
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "INSTANCE_OF",
+    "object": "artificial intelligence research organization",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "for-profit public benefit corporation",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "nonprofit foundation",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "OPERATES_IN",
+    "object": "San Francisco",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "DEVELOPED",
+    "object": "generative pre-trained transformer family of large language models",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "DEVELOPED",
+    "object": "DALL-E series of text-to-image models",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "DEVELOPED",
+    "object": "Sora series of text-to-video models",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Global, LLC",
+    "relation": "DEVELOPED",
+    "object": "ChatGPT",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational technology company",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Redmond, Washington",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "DEVELOPED",
+    "object": "Windows",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "Big Tech company",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "largest software company by revenue",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "one of the most valuable public companies",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "one of the most valuable brands globally",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational technology corporation",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "information technology",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "online advertising",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "search engine technology",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "email",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "cloud computing",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "software",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "quantum computing",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "e-commerce",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "consumer electronics",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "artificial intelligence (AI)",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "relation": "ASSOCIATED_WITH",
+    "object": "BBC",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Alphabet Inc.",
+    "relation": "INSTANCE_OF",
+    "object": "Big Tech company",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational technology company",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Cupertino, California",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Silicon Valley",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "KNOWN_FOR",
+    "object": "consumer electronics",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "KNOWN_FOR",
+    "object": "software",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "KNOWN_FOR",
+    "object": "online services",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "FOUNDED_BY",
+    "object": "Steve Jobs",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "FOUNDED_BY",
+    "object": "Steve Wozniak",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "FOUNDED_BY",
+    "object": "Ronald Wayne",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "FOUNDED_IN",
+    "object": "1976",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Computer Company",
+    "relation": "FORMERLY_KNOWN_AS",
+    "object": "Apple Inc.",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Computer, Inc.",
+    "relation": "FORMERLY_KNOWN_AS",
+    "object": "Apple Inc.",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "INSTANCE_OF",
+    "object": "Big Tech company",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "relation": "RENAMED_IN",
+    "object": "2007",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational technology company",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ENGAGED_IN",
+    "object": "e-commerce",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ENGAGED_IN",
+    "object": "cloud computing",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ENGAGED_IN",
+    "object": "online advertising",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ENGAGED_IN",
+    "object": "digital streaming",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ENGAGED_IN",
+    "object": "artificial intelligence",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "FOUNDED_IN",
+    "object": "1994",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "FOUNDED_BY",
+    "object": "Jeff Bezos",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "FOUNDED_IN",
+    "object": "Bellevue, Washington",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon.com, Inc.",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Big Tech company",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational technology company",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Menlo Park, California",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "Facebook",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "Instagram",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "WhatsApp",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "Messenger",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "Threads",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OWNS",
+    "object": "Manus",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "OPERATES",
+    "object": "advertising network",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Big Tech",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms",
+    "relation": "ALSO_KNOWN_AS",
+    "object": "Facebook",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "INSTANCE_OF",
+    "object": "American technology company",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Santa Clara, California",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "DEVELOPED",
+    "object": "graphics processing units",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "DEVELOPED",
+    "object": "systems on chips",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "DEVELOPED",
+    "object": "application programming interfaces",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "FOUNDED_IN",
+    "object": "1993",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "FOUNDED_BY",
+    "object": "Jensen Huang",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "FOUNDED_BY",
+    "object": "Chris Malachowsky",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "FOUNDED_BY",
+    "object": "Curtis Priem",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia Corporation",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Big Tech company",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "INSTANCE_OF",
+    "object": "American multinational automotive and clean energy company",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "OPERATES_IN",
+    "object": "Austin, Texas",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "DEVELOPS",
+    "object": "battery electric vehicles",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "DEVELOPS",
+    "object": "stationary battery energy storage devices",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "DEVELOPS",
+    "object": "solar panels",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "Tesla, Inc.",
+    "relation": "DEVELOPS",
+    "object": "solar shingles",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+  },
+  {
+    "subject": "YouTube",
+    "relation": "INSTANCE_OF",
+    "object": "online video sharing platform",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "OWNED_BY",
+    "object": "Google",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "FOUNDED_IN",
+    "object": "2005",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "FOUNDED_BY",
+    "object": "Chad Hurley",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "FOUNDED_BY",
+    "object": "Jawed Karim",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "FOUNDED_BY",
+    "object": "Steve Chen",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "Chad Hurley",
+    "relation": "ASSOCIATED_WITH",
+    "object": "PayPal",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "Jawed Karim",
+    "relation": "ASSOCIATED_WITH",
+    "object": "PayPal",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "Steve Chen",
+    "relation": "ASSOCIATED_WITH",
+    "object": "PayPal",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "OPERATES_IN",
+    "object": "San Bruno, California",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "INSTANCE_OF",
+    "object": "second-most-visited website",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Google",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "INSTANCE_OF",
+    "object": "social networking service",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "FOUNDED_BY",
+    "object": "Reid Hoffman",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "FOUNDED_BY",
+    "object": "Eric Ly",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "FOUNDED_IN",
+    "object": "2003",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "INVESTED_IN",
+    "object": "Sequoia Capital",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "OPERATES_IN",
+    "object": "United States",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  }
+]
