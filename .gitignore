@@ -4,3 +4,12 @@ venv/
 env/
 bin/
 lib/
+
+# Python Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Also block the .env you almost pushed!
+.env
