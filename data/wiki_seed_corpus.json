@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wiki_001",
+    "title": "OpenAI",
+    "url": "https://en.wikipedia.org/wiki/OpenAI",
+    "text": "OpenAI is an American artificial intelligence organization. It is known for developing ChatGPT and other generative AI systems. OpenAI was founded in 2015. Microsoft later became a major investor and commercial partner of OpenAI."
+  },
+  {
+    "id": "wiki_002",
+    "title": "Microsoft",
+    "url": "https://en.wikipedia.org/wiki/Microsoft",
+    "text": "Microsoft is an American technology company founded by Bill Gates and Paul Allen in 1975. Microsoft develops software, cloud services, and computing platforms. Microsoft acquired LinkedIn in 2016 and has invested in OpenAI."
+  },
+  {
+    "id": "wiki_003",
+    "title": "Google",
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "text": "Google is an American technology company founded by Larry Page and Sergey Brin in 1998. Google operates search, advertising, cloud, software, and internet services. Google acquired YouTube in 2006 and developed Android."
+  },
+  {
+    "id": "wiki_004",
+    "title": "Apple Inc.",
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "text": "Apple Inc. is an American technology company founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976. Apple develops consumer electronics, software, and services. The iPhone is one of Apple's major products."
+  },
+  {
+    "id": "wiki_005",
+    "title": "Amazon (company)",
+    "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "text": "Amazon is an American technology company founded by Jeff Bezos in 1994. Amazon operates e-commerce and cloud computing services. Amazon Web Services, also known as AWS, provides cloud infrastructure."
+  },
+  {
+    "id": "wiki_006",
+    "title": "Meta Platforms",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "text": "Meta Platforms is an American technology company formerly known as Facebook. It was founded by Mark Zuckerberg and co-founders in 2004. Meta acquired Instagram in 2012 and WhatsApp in 2014."
+  },
+  {
+    "id": "wiki_007",
+    "title": "Nvidia",
+    "url": "https://en.wikipedia.org/wiki/Nvidia",
+    "text": "Nvidia is an American technology company founded by Jensen Huang, Chris Malachowsky, and Curtis Priem in 1993. Nvidia designs GPUs and computing technologies used in gaming, data centers, and AI computing."
+  },
+  {
+    "id": "wiki_008",
+    "title": "Tesla, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+    "text": "Tesla, Inc. is an electric vehicle and clean energy company. Tesla was founded by Martin Eberhard and Marc Tarpenning in 2003. Elon Musk later became closely associated with Tesla as investor and CEO."
+  },
+  {
+    "id": "wiki_009",
+    "title": "YouTube",
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "text": "YouTube is an online video sharing platform. It was acquired by Google in 2006. YouTube is connected to online video, user-generated content, and digital advertising."
+  },
+  {
+    "id": "wiki_010",
+    "title": "LinkedIn",
+    "url": "https://en.wikipedia.org/wiki/LinkedIn",
+    "text": "LinkedIn is a professional networking platform. It was acquired by Microsoft in 2016. LinkedIn is used for professional identity, recruitment, and business networking."
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "subject": "OpenAI",
+    "relation": "INSTANCE_OF",
+    "object": "AI organization",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_IN",
+    "object": "2015",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "ChatGPT",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "ASSOCIATED_WITH",
+    "object": "generative AI",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Sam Altman",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Greg Brockman",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Ilya Sutskever",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Elon Musk",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_BY",
+    "object": "Bill Gates",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_BY",
+    "object": "Paul Allen",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_IN",
+    "object": "1975",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "ACQUIRED",
+    "object": "LinkedIn",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "ACQUIRED_IN",
+    "object": "2016",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "INVESTED_IN",
+    "object": "OpenAI",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "OPERATES_IN",
+    "object": "cloud computing",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_BY",
+    "object": "Larry Page",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_BY",
+    "object": "Sergey Brin",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_IN",
+    "object": "1998",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "ACQUIRED",
+    "object": "YouTube",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "ACQUIRED_IN",
+    "object": "2006",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "DEVELOPED",
+    "object": "Android",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google",
+    "relation": "OPERATES_IN",
+    "object": "online advertising",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+
+  {
+    "subject": "Apple",
+    "relation": "FOUNDED_BY",
+    "object": "Steve Jobs",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple",
+    "relation": "FOUNDED_BY",
+    "object": "Steve Wozniak",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple",
+    "relation": "FOUNDED_BY",
+    "object": "Ronald Wayne",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple",
+    "relation": "FOUNDED_IN",
+    "object": "1976",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple",
+    "relation": "DEVELOPED",
+    "object": "iPhone",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple",
+    "relation": "OPERATES_IN",
+    "object": "consumer electronics",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+
+  {
+    "subject": "Amazon",
+    "relation": "FOUNDED_BY",
+    "object": "Jeff Bezos",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "FOUNDED_IN",
+    "object": "1994",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "CREATED",
+    "object": "Amazon Web Services",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon Web Services",
+    "relation": "ALSO_KNOWN_AS",
+    "object": "AWS",
+    "source_title": "Amazon Web Services",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+  },
+  {
+    "subject": "AWS",
+    "relation": "OPERATES_IN",
+    "object": "cloud computing",
+    "source_title": "Amazon Web Services",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+  },
+
+  {
+    "subject": "Meta",
+    "relation": "FORMERLY_KNOWN_AS",
+    "object": "Facebook",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "FOUNDED_BY",
+    "object": "Mark Zuckerberg",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "FOUNDED_IN",
+    "object": "2004",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "ACQUIRED",
+    "object": "Instagram",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "ACQUIRED",
+    "object": "WhatsApp",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "ACQUIRED_IN",
+    "object": "2012",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "ACQUIRED_IN",
+    "object": "2014",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta",
+    "relation": "OPERATES_IN",
+    "object": "social networking",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+
+  {
+    "subject": "Nvidia",
+    "relation": "FOUNDED_BY",
+    "object": "Jensen Huang",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "relation": "FOUNDED_BY",
+    "object": "Chris Malachowsky",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "relation": "FOUNDED_BY",
+    "object": "Curtis Priem",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "relation": "FOUNDED_IN",
+    "object": "1993",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "relation": "DEVELOPED",
+    "object": "GPU",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "relation": "OPERATES_IN",
+    "object": "AI computing",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_BY",
+    "object": "Martin Eberhard",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_BY",
+    "object": "Marc Tarpenning",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_IN",
+    "object": "2003",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+  {
+    "subject": "Elon Musk",
+    "relation": "ASSOCIATED_WITH",
+    "object": "Tesla",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+  {
+    "subject": "Tesla",
+    "relation": "OPERATES_IN",
+    "object": "electric vehicles",
+    "source_title": "Tesla, Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+
+  {
+    "subject": "YouTube",
+    "relation": "INSTANCE_OF",
+    "object": "video sharing platform",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "YouTube",
+    "relation": "OPERATES_IN",
+    "object": "online video",
+    "source_title": "YouTube",
+    "source_url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "INSTANCE_OF",
+    "object": "professional networking platform",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  },
+  {
+    "subject": "LinkedIn",
+    "relation": "OPERATES_IN",
+    "object": "professional networking",
+    "source_title": "LinkedIn",
+    "source_url": "https://en.wikipedia.org/wiki/LinkedIn"
+  }
+]

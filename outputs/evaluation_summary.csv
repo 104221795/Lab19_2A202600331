@@ -1,0 +1,20 @@
+﻿metric,value
+Total questions,20.0
+Simple questions,9.0
+Multi-hop questions,11.0
+Flat RAG correct,8.0
+GraphRAG correct,19.0
+Flat RAG accuracy,0.4
+GraphRAG accuracy,0.95
+Flat RAG simple accuracy,0.44
+GraphRAG simple accuracy,1.0
+Flat RAG multi-hop accuracy,0.36
+GraphRAG multi-hop accuracy,0.91
+GraphRAG-only wins,11.0
+Flat RAG-only wins,0.0
+Ties,8.0
+Neither correct,1.0
+Average Flat RAG query time,0.011397
+Average GraphRAG query time,0.000178
+Average Flat RAG token estimate,272.35
+Average GraphRAG token estimate,94.3

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wiki_001",
+    "title": "OpenAI",
+    "url": "https://en.wikipedia.org/wiki/OpenAI",
+    "text": "OpenAI Global, LLC is an American artificial intelligence (AI) research organization consisting of a for-profit public benefit corporation (PBC) and a nonprofit foundation, headquartered in San Francisco. OpenAI developed the generative pre-trained transformer (GPT) family of large language models, the DALL-E series of text-to-image models, and the Sora series of text-to-video models, which have influenced industry research and commercial applications. Its release of ChatGPT in November 2022 has been credited with catalyzing widespread interest in generative AI."
+  },
+  {
+    "id": "wiki_002",
+    "title": "Microsoft",
+    "url": "https://en.wikipedia.org/wiki/Microsoft",
+    "text": "Microsoft Corporation is an American multinational technology company headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like Windows and has since expanded into areas such as Internet services, cloud computing, artificial intelligence, video gaming, and more. A Big Tech company, Microsoft is the largest software company by revenue, one of the most valuable public companies, and one of the most valuable brands globally."
+  },
+  {
+    "id": "wiki_003",
+    "title": "Google",
+    "url": "https://en.wikipedia.org/wiki/Google",
+    "text": "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company Alphabet Inc. has been described as a Big Tech company."
+  },
+  {
+    "id": "wiki_004",
+    "title": "Apple Inc.",
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "text": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. It was renamed to its current name in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies."
+  },
+  {
+    "id": "wiki_005",
+    "title": "Amazon (company)",
+    "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "text": "Amazon.com, Inc. is an American multinational technology company engaged in e-commerce, cloud computing, online advertising, digital streaming, and artificial intelligence. Founded in 1994 by Jeff Bezos in Bellevue, Washington, the company originally started as an online marketplace for books but gradually expanded its offerings to include a wide range of product categories, referred to as \"The Everything Store\". Amazon has been described as a Big Tech company."
+  },
+  {
+    "id": "wiki_006",
+    "title": "Meta Platforms",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "text": "Meta Platforms, Inc. is an American multinational technology company headquartered in Menlo Park, California. Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus. The company also operates an advertising network for its own sites and third parties; as of 2023, advertising accounted for 97.8 percent of its total revenue. Meta has been described as a part of Big Tech, which refers to the largest six tech companies in the United States, Alphabet (Google), Amazon, Apple, Meta (Facebook), Microsoft, and Nvidia, which are also the largest companies in the world by market capitalization."
+  },
+  {
+    "id": "wiki_007",
+    "title": "Nvidia",
+    "url": "https://en.wikipedia.org/wiki/Nvidia",
+    "text": "Nvidia Corporation is an American technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for data science, high-performance computing, video games, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia has been widely described as a Big Tech company."
+  },
+  {
+    "id": "wiki_008",
+    "title": "Tesla, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc.",
+    "text": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs), stationary battery energy storage devices from home to grid-scale, solar panels and solar shingles, and related products and services."
+  },
+  {
+    "id": "wiki_009",
+    "title": "YouTube",
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "text": "YouTube is an American online video sharing platform owned by Google. YouTube was founded on February 14, 2005, by Chad Hurley, Jawed Karim, and Steve Chen who were all former employees of PayPal. Headquartered in San Bruno, California, it is the second-most-visited website in the world, after Google itself. In January 2024, YouTube had reached more than 2.7 billion monthly active users, who collectively watched more than one billion hours of video every day. As of May 2019, videos were being uploaded to the platform at a rate of more than 500 hours of video per minute, and as of mid-2024, there were approximately 14.8 billion videos in total."
+  },
+  {
+    "id": "wiki_010",
+    "title": "LinkedIn",
+    "url": "https://en.wikipedia.org/wiki/LinkedIn",
+    "text": "LinkedIn is an American business and employment-oriented social networking service used globally. The platform is primarily used for professional networking and career development, as it allows jobseekers to post their CVs and employers to post their job listings. As of 2026, LinkedIn has more than 1.2 billion registered members from over 200 countries and territories. It was launched on May 5, 2003, by Reid Hoffman and Eric Ly, receiving financing from numerous venture capital firms, including Sequoia Capital, in the years following its inception. Users can invite other people to become connections on the platform, regardless of whether the invitees are already members of LinkedIn. LinkedIn can also be used to organize offline events, create and join groups, write articles, and post photos and videos."
+  }
+]
